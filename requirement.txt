@@ -1,0 +1,24 @@
+# Dependencias principales para el proyecto YOLO
+opencv-python>=4.8.0
+numpy>=1.21.0
+gradio>=4.0.0
+pandas>=1.5.0
+ultralytics>=8.0.0
+
+# Dependencias adicionales para el procesamiento
+matplotlib>=3.5.0
+Pillow>=9.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Para el manejo de datasets y anotaciones
+pyyaml>=6.0
+requests>=2.25.0
+
+# Utilidades
+tqdm>=4.60.0
+
+# Para desarrollo y testing (opcionales)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8

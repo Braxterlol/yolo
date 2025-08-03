@@ -1,0 +1,10 @@
+sabritas_original
+sabritas_flaming_hot
+sabritas_ranch
+sabritas_limon
+sabritas_queso
+sabritas_crema_especias
+sabritas_papas
+sabritas_ruffles
+sabritas_cheetos
+sabritas_doritos
